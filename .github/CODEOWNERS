@@ -1,0 +1,44 @@
+# THULI Monorepo Code Owners
+# Workstream roles map to human/agent owners defined in AGENTS.md
+
+# Global & Architecture Governance
+*                                       @yogesh @tl-01
+/ARCHITECTURE.md                        @yogesh @tl-01
+/AGENTS.md                              @yogesh @tl-01
+/SECURITY.md                            @yogesh @tl-01
+/CONTRIBUTING.md                        @yogesh @tl-01
+/.github/                               @yogesh @tl-01
+
+# Shared Packages
+/packages/                              @tl-01
+
+# Frontend (Storefront & Admin)
+/apps/web/                              @fe-01 @tl-01
+/apps/web/src/features/storefront/      @fe-01
+/apps/web/src/features/admin/           @fe-02 @tl-01
+/packages/design-tokens/                @fe-01 @tl-01
+
+# Backend Domain Modules
+/apps/api/                              @be-01 @tl-01
+/apps/api/src/modules/authentication/   @be-01 @tl-01
+/apps/api/src/modules/products/         @be-01
+/apps/api/src/modules/orders/           @be-01
+/apps/api/src/modules/inventory/        @be-01 @db-01
+/apps/api/src/modules/shipping/         @be-01
+/apps/api/src/modules/tracking/         @be-01
+/apps/api/src/modules/notifications/    @be-01 @pay-01
+/apps/api/src/modules/payments/         @pay-01 @tl-01
+/apps/api/src/modules/billing/          @pay-01 @tl-01
+
+# Database & Integrations
+/database/                              @db-01 @tl-01
+/integrations/paytm/                    @pay-01 @tl-01
+/integrations/apps-script-mailer/       @pay-01 @be-01
+/integrations/whatsapp/                 @pay-01
+/integrations/turnstile/                @be-01 @tl-01
+
+# Testing, Infrastructure & Docs
+/testing/                               @qa-01
+/infrastructure/                        @devops-01 @tl-01
+/docs/                                  @pm-01 @tl-01
+/reference/                             @yogesh

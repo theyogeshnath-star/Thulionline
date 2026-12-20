@@ -1,0 +1,13 @@
+{
+  "productCovers": {
+    "thodakkam": "01-thodakkam.webp",
+    "anbu-duo": "02-anbu-duo.webp",
+    "nalam-trio": "03-nalam-trio.webp"
+  },
+  "sharedGallery": [
+    {"file":"04-apply.webp","alt":"Step 1: Apply oil on your scalp."},
+    {"file":"05-massage.webp","alt":"Step 2: Massage with fingertips using a circular motion."},
+    {"file":"06-external-use-only.webp","alt":"External use only. Avoid contact with eyes."},
+    {"file":"07-care-with-care.webp","alt":"Do not use on red, painful, scraped or infected skin."}
+  ]
+}

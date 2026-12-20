@@ -1,0 +1,16 @@
+{
+  "extends": "@thuli/config/tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/types" },
+    { "path": "../../packages/schemas" },
+    { "path": "../../packages/design-tokens" }
+  ]
+}

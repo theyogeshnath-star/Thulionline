@@ -1,0 +1,54 @@
+# THULI — Cloudflare Workers & D1 Configuration
+# Phase 0 Baseline: No external resources provisioned yet.
+# Replace placeholder database_id values only when provisioning approved staging/production D1 instances.
+
+name = "thuli-online"
+main = "../../apps/api/src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "../../apps/web/dist"
+binding = "ASSETS"
+
+# Local development (Wrangler / Miniflare)
+[[d1_databases]]
+binding = "DB"
+database_name = "thuli-db-local"
+database_id = "local-dev-placeholder"
+migrations_dir = "../../database/migrations"
+
+[vars]
+APP_ENV = "local"
+ALLOW_MOCK_PAYMENTS = "true"
+ALLOW_SYNTHETIC_AUTH = "true"
+
+# Isolated Staging Environment (Free Workers Subdomain)
+[env.staging]
+name = "thuli-online-staging"
+
+[[env.staging.d1_databases]]
+binding = "DB"
+database_name = "thuli-db-staging"
+database_id = "REPLACE_WITH_STAGING_D1_ID"
+migrations_dir = "../../database/migrations"
+
+[env.staging.vars]
+APP_ENV = "staging"
+ALLOW_MOCK_PAYMENTS = "false"
+ALLOW_SYNTHETIC_AUTH = "false"
+
+# Isolated Production Environment (Locked until Phase 6 approval)
+[env.production]
+name = "thuli-online-prod"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "thuli-db-prod"
+database_id = "REPLACE_WITH_PROD_D1_ID"
+migrations_dir = "../../database/migrations"
+
+[env.production.vars]
+APP_ENV = "production"
+ALLOW_MOCK_PAYMENTS = "false"
+ALLOW_SYNTHETIC_AUTH = "false"

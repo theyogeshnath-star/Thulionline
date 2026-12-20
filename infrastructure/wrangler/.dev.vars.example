@@ -1,0 +1,27 @@
+# Copy to apps/api/.dev.vars for local development only (NEVER commit .dev.vars)
+# All values below are empty or synthetic placeholders.
+
+APP_ENV=local
+SESSION_SECRET=replace-with-local-random-32-byte-hex
+CSRF_SECRET=replace-with-local-random-32-byte-hex
+
+# Google OIDC (Admin Allow-List)
+GOOGLE_OIDC_CLIENT_ID=
+GOOGLE_OIDC_CLIENT_SECRET=
+ADMIN_ALLOWLIST_EMAILS=
+
+# Cloudflare Turnstile (use Cloudflare test keys locally)
+TURNSTILE_SECRET_KEY=
+
+# Paytm PG (local uses mock adapter; staging/prod require real secrets in Wrangler secret store)
+PAYTM_MODE=mock
+PAYTM_MID=
+PAYTM_MERCHANT_KEY=
+PAYTM_WEBSITE=WEBSTAGING
+
+# Google Apps Script Outbox Bridge
+APPS_SCRIPT_BRIDGE_SECRET=
+
+# Direct UPI & Business Contact (approved values only)
+MERCHANT_UPI_ID=
+MERCHANT_WHATSAPP_E164=

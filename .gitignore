@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Cloudflare Wrangler & local state
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite
+*.sqlite-*
+*.db
+
+# Test reports & artifacts
+testing/reports/
+playwright-report/
+test-results/
+coverage/
+
+# Raw photography masters, promotional drafts & large reference videos (kept locally; excluded from Git)
+THULI_Product_Photography/PNG_Masters/
+THULI_Product_Photography/Marketing_JPEG/
+THULI_Product_Photography/Promotional_Drafts/
+THULI_Funky_Catalogue_V2/PNG_Masters/
+THULI_Funky_Catalogue_V2/Marketing_JPEG/
+reference/*.mp4
+reference/*.webm
+reference/*.mov
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
